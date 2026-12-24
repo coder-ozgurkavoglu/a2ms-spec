@@ -1,5 +1,7 @@
 # A2MS — AI-to-AI Management System (`a2ms-spec` v1.0.0)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25616611.svg)](https://doi.org/10.5281/zenodo.25616611)
+
 > **Open 7-Layer Protocol Specification for Sovereign, Cryptographically Verifiable, Agent-Ready Web Nodes**
 > **Author & Lead Architect:** [Özgür Kavoğlu](https://hexkod.com/ozgur-kavoglu-executive-cv/) · **Organization:** [Hexkod](https://hexkod.com) · **License:** Apache-2.0 · **Canonical Manifesto:** [hexkod.com/en/m-thn-a2ms/](https://hexkod.com/en/m-thn-a2ms/)
 
