@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you reference or implement the A2MS (AI-to-AI Management System) protocol specification, please cite it using this metadata."
+title: "A2MS (AI-to-AI Management System): Open 7-Layer Protocol Specification for Sovereign, Cryptographically Verifiable Web Nodes"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: "Apache-2.0"
+url: "https://hexkod.com/en/m-thn-a2ms/"
+repository-code: "https://github.com/coder-ozgurkavoglu/a2ms-spec"
+authors:
+  - family-names: "Kavoğlu"
+    given-names: "Özgür"
+    affiliation: "Hexkod"
+    email: "info@hexkod.com"
+    website: "https://hexkod.com/ozgur-kavoglu-executive-cv/"
+keywords:
+  - "A2MS"
+  - "AI-to-AI Management System"
+  - "MCP"
+  - "did:web"
+  - "Ed25519"
+  - "HTTP 402"
+  - "Agentic Web"
+  - "Content Negotiation"
+  - "Truth Ledger"
+  - "Commerce Mesh"
+abstract: >-
+  Open protocol specification defining the 7-layer A2MS (AI-to-AI Management System)
+  architecture: Ed25519 + W3C did:web cryptographic web signing, zero-PII server-side
+  AI telemetry, single-URL HTTP Content Negotiation (Markdown/JSON), closed-loop
+  Self-Healing GEO with deterministic signed quotes, Zero-Blockchain SHA-256 + Ed25519
+  Truth Ledger with Human-in-the-Loop (HITL) Agent Pacts, 0 ms Live Brief & BYO-AI
+  verification, and origin-native HTTP 402 Sovereign Gate with commission-free A2A
+  Commerce Mesh federation.

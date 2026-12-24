@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hexkod.com/spec/agent-pact-v1.schema.json",
+  "title": "A2MS Agent Pact v1 (Human-in-the-Loop A2A Mutually Signed Agreement)",
+  "description": "Schema for commercial proposals submitted by external AI agents via MCP propose_agent_pact and countersigned by an authorized human operator.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "pact_id",
+    "status",
+    "hitl_required",
+    "offer_token",
+    "package_slug",
+    "total_incl_vat",
+    "currency",
+    "customer_name",
+    "customer_email",
+    "created_at"
+  ],
+  "properties": {
+    "pact_id": {
+      "type": "string",
+      "pattern": "^pact_[0-9]{8}_[a-f0-9]{8,}$"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["pending", "countersigned", "rejected", "expired"]
+    },
+    "hitl_required": {
+      "type": "boolean",
+      "const": true,
+      "description": "Autonomous execution is forbidden; human countersignature is mandatory."
+    },
+    "offer_token": {
+      "type": "string",
+      "minLength": 20,
+      "description": "Ed25519-signed deterministic quote token produced by simulate_quote."
+    },
+    "package_slug": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 100
+    },
+    "total_incl_vat": {
+      "type": "number",
+      "minimum": 0
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "customer_name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 160
+    },
+    "customer_email": {
+      "type": "string",
+      "format": "email"
+    },
+    "agent_did": {
+      "type": "string",
+      "description": "Optional W3C DID of the proposing buyer agent."
+    },
+    "agent_signature": {
+      "type": "string",
+      "description": "Optional Ed25519 signature by the buyer agent."
+    },
+    "countersigned_by": {
+      "type": ["string", "null"],
+      "description": "Authorized human operator who countersigned the pact."
+    },
+    "countersignature_b64": {
+      "type": ["string", "null"],
+      "description": "Origin server Ed25519 countersignature."
+    },
+    "ledger_receipt_id": {
+      "type": ["string", "null"],
+      "description": "Associated Truth Ledger receipt_id created upon countersignature."
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

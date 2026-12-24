@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hexkod.com/spec/commerce-mesh-v1.schema.json",
+  "title": "A2MS Commerce Mesh v1 (/.well-known/a2ms-mesh.json)",
+  "description": "Ed25519-signed commission-free Agent-to-Agent (A2A) commerce federation manifest published by A2MS origin nodes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol",
+    "node",
+    "peers",
+    "generated_at",
+    "proof"
+  ],
+  "properties": {
+    "protocol": {
+      "type": "string",
+      "const": "A2MS-Commerce-Mesh/1.0"
+    },
+    "node": {
+      "type": "object",
+      "required": ["did", "name", "url", "mcp_endpoint", "commission_rate"],
+      "properties": {
+        "did": { "type": "string", "pattern": "^did:web:.+$" },
+        "name": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "mcp_endpoint": { "type": "string", "format": "uri" },
+        "region": { "type": "string" },
+        "commission_rate": { "type": "number", "const": 0 }
+      }
+    },
+    "peers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "domain", "mcp_endpoint", "category"],
+        "properties": {
+          "name": { "type": "string" },
+          "domain": { "type": "string" },
+          "did": { "type": "string" },
+          "mcp_endpoint": { "type": "string", "format": "uri" },
+          "category": { "type": "string" },
+          "verified": { "type": "boolean" }
+        }
+      }
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "proof": {
+      "type": "object",
+      "required": ["type", "verificationMethod", "signature"],
+      "properties": {
+        "type": { "type": "string", "const": "Ed25519Signature2020" },
+        "verificationMethod": { "type": "string" },
+        "created": { "type": "string", "format": "date-time" },
+        "signature": { "type": "string" }
+      }
+    }
+  }
+}

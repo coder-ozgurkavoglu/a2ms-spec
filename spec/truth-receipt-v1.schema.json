@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hexkod.com/spec/truth-receipt-v1.schema.json",
+  "title": "A2MS Truth Receipt v1 (Zero-Blockchain Hash-Chained Ledger)",
+  "description": "Cryptographic receipt schema emitted by an A2MS origin node via X-MTHN-Receipt-ID and verified through /dogrula/ or MCP verify_receipt.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "receipt_id",
+    "seq_no",
+    "entity_type",
+    "entity_slug",
+    "content_sha256",
+    "prev_chain_hash",
+    "chain_hash",
+    "signature_b64",
+    "key_id",
+    "issued_at"
+  ],
+  "properties": {
+    "receipt_id": {
+      "type": "string",
+      "pattern": "^rcpt_[0-9]{8}_[0-9]{5,}$",
+      "description": "Unique monotonically ordered receipt identifier."
+    },
+    "seq_no": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Sequential ledger index."
+    },
+    "entity_type": {
+      "type": "string",
+      "enum": ["page", "catalog", "quote", "pact", "mesh"],
+      "description": "Kind of origin artifact sealed in this ledger block."
+    },
+    "entity_slug": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 255,
+      "description": "Canonical URL path or resource identifier."
+    },
+    "content_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "description": "Lowercase hex SHA-256 digest of the canonical payload."
+    },
+    "prev_chain_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "description": "chain_hash of the preceding ledger record (64 zeros for genesis)."
+    },
+    "chain_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "description": "SHA-256(prev_chain_hash || '|' || content_sha256 || '|' || entity_slug || '|' || issued_at)."
+    },
+    "signature_b64": {
+      "type": "string",
+      "minLength": 64,
+      "description": "Base64url-encoded Ed25519 signature over chain_hash using the origin's did:web key."
+    },
+    "key_id": {
+      "type": "string",
+      "pattern": "^did:web:.+#.+$",
+      "description": "W3C did:web verificationMethod ID (e.g. did:web:hexkod.com#key-1)."
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO-8601 UTC timestamp of receipt creation."
+    }
+  }
+}
