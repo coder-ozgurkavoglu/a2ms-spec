@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you reference or implement the A2MS (AI-to-AI Management System) protocol specification, please cite it using this metadata."
-title: "A2MS (AI-to-AI Management System): Open 7-Layer Protocol Specification for Sovereign, Cryptographically Verifiable Web Nodes"
-version: "1.0.0"
-date-released: "2026-12-25"
+title: "A2MS (AI-to-AI Management System) v3.0: Open Protocol Specification for Universal Agent Commerce, ACSP Security & Autonomous Web Transactions"
+version: "3.0.0"
+date-released: "2026-12-28"
 license: "Apache-2.0"
 url: "https://hexkod.com/en/m-thn-a2ms/"
 repository-code: "https://github.com/coder-ozgurkavoglu/a2ms-spec"
@@ -12,22 +12,29 @@ authors:
     affiliation: "Hexkod"
     email: "info@hexkod.com"
     website: "https://hexkod.com/ozgur-kavoglu-executive-cv/"
+    orcid: "https://orcid.org/0009-0009-4557-065X"
 keywords:
   - "A2MS"
   - "AI-to-AI Management System"
+  - "UCP"
+  - "AP2"
   - "MCP"
+  - "ACSP"
   - "did:web"
   - "Ed25519"
   - "HTTP 402"
+  - "x402"
+  - "Two-Phase Commit"
+  - "Proof-of-Reality"
+  - "Rule Cartridges"
   - "Agentic Web"
-  - "Content Negotiation"
-  - "Truth Ledger"
-  - "Commerce Mesh"
 abstract: >-
-  Open protocol specification defining the 7-layer A2MS (AI-to-AI Management System)
-  architecture: Ed25519 + W3C did:web cryptographic web signing, zero-PII server-side
-  AI telemetry, single-URL HTTP Content Negotiation (Markdown/JSON), closed-loop
-  Self-Healing GEO with deterministic signed quotes, Zero-Blockchain SHA-256 + Ed25519
-  Truth Ledger with Human-in-the-Loop (HITL) Agent Pacts, 0 ms Live Brief & BYO-AI
-  verification, and origin-native HTTP 402 Sovereign Gate with commission-free A2A
-  Commerce Mesh federation.
+  Open protocol specification v3.0.0 defining the AI-to-AI Management System (A2MS)
+  architecture: Ed25519 + W3C did:web cryptographic web signing, Universal Protocol
+  Compiler (Google/Shopify UCP with org.a2ms.* extensions, OpenAI/Stripe ACP, AP2
+  Mandates, x402), 3-zone Agent Content Security Policy (ACSP), <1 KB Semantic Delta
+  Stream, Canary & Signed Claim TTL attribution, <10 KB offline JSON-Logic Proof-Carrying
+  Rule Cartridges, Open-Web Two-Phase Commit (A2MS-2PC), zero-PII Proof-of-Reality
+  (A2MS-PoR), server-secret Deterministic M2M Bargaining (A2MS-Negotiate) with
+  Human-in-the-Loop (HITL) enforcement, and Decentralized Agent Reputation
+  (A2MS-TrustGraph).

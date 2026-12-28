@@ -1,9 +1,10 @@
-A2MS — AI-to-AI Management System Open Protocol Specification
+A2MS — AI-to-AI Management System Open Protocol Specification (v3.0.0)
 Copyright © 2026 Özgür Kavoğlu / Hexkod (hexkod.com).
 Protected automatically under Turkish Law No. 5846 (FSEK) and the Berne Convention.
-Reference proprietary engine: Hexkod M-THN (closed-source).
+Reference proprietary engine: Hexkod M-THN v3.0.0 (closed-source).
 
-This repository publishes ONLY the open protocol specification, JSON Schemas,
-and minimal reference verifiers under the Apache License, Version 2.0.
+This repository publishes ONLY the open protocol specifications, RFC drafts,
+JSON Schemas, minimal reference verifiers, and Gemini ADK demo scripts under
+the Apache License, Version 2.0.
 Trademarks "Hexkod", "Hexkod M-THN", and the closed-source Hexkod M-THN Core
 implementation remain the exclusive intellectual property of Özgür Kavoğlu / Hexkod.
