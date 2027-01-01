@@ -32,7 +32,7 @@ final class A2msUcpVerifier
             CURLOPT_TIMEOUT        => 10,
             CURLOPT_FOLLOWLOCATION => true,
             CURLOPT_HTTPHEADER     => array_merge(['Accept: application/json'], $headers),
-            CURLOPT_USERAGENT      => 'A2MS-OpenVerifier-PHP/3.0',
+            CURLOPT_USERAGENT      => 'A2MS-OpenVerifier-PHP/4.0',
         ]);
         $raw  = (string)curl_exec($ch);
         $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
@@ -72,8 +72,9 @@ final class A2msUcpVerifier
 
     /**
      * Verifies a detached Ed25519 proof on a JSON document using the origin's DID public key.
+     * In A2MS v4.0.0+, canonical signing covers attribution_proof and payload_bytes (only 'proof' is stripped).
      */
-    public static function verifySignedDocument(array $doc, string $publicKeyBin, array $stripKeys = ['proof', 'attribution_proof', 'payload_bytes']): bool
+    public static function verifySignedDocument(array $doc, string $publicKeyBin, array $stripKeys = ['proof']): bool
     {
         if (!extension_loaded('sodium')) {
             throw new RuntimeException('PHP libsodium extension is required.');
