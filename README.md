@@ -1,6 +1,6 @@
 # A2MS — AI-to-AI Management System (`a2ms-spec` v4.0.0)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25718477.svg)](https://doi.org/10.5281/zenodo.25718477)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25876851.svg)](https://doi.org/10.5281/zenodo.25876851)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 > **Open Protocol Specification for the 5-Pillar Agentic Web: Universal Agent Commerce (UCP/ACP/AP2/x402), MCP 2026, ACSP Security, KYB Trust Anchors & Zero-Migration Cloud Sidecar**
